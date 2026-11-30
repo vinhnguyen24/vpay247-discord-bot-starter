@@ -1,0 +1,29 @@
+{
+  "name": "vpay247-discord-bot-starter",
+  "version": "1.0.0",
+  "description": "Accept Vietnam VietQR bank transfers in your Discord bot, auto-assign roles on signed VPay247 webhooks, and settle 100% in USDT.",
+  "type": "module",
+  "main": "src/index.mjs",
+  "scripts": {
+    "start": "node src/index.mjs",
+    "check": "node --check src/index.mjs"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "dependencies": {
+    "discord.js": "^14.16.3",
+    "dotenv": "^16.4.5",
+    "express": "^4.21.1"
+  },
+  "keywords": [
+    "discord-bot",
+    "vietqr",
+    "usdt",
+    "payment-gateway",
+    "vpay247",
+    "vietnam-payments",
+    "webhook"
+  ],
+  "license": "MIT"
+}
